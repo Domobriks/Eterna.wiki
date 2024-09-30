@@ -6,17 +6,26 @@
 # Characters
 ## Players
 * [Amiel](https://github.com/Domobriks/Eterna/wiki/Amiel)
+* [Ealoviel](https://github.com/Domobriks/Eterna/wiki/Ealoviel)
+* [Eden](https://github.com/Domobriks/Eterna/wiki/Eden)
+* [SpongeBomb](https://github.com/Domobriks/Eterna/wiki/SpongeBomb)
+* [Panini](https://github.com/Domobriks/Eterna/wiki/Panini)
 
 ## NPC's
 ### Mortals
 * [Maria](https://github.com/Domobriks/Eterna/wiki/Maria)
+* [Elijah](https://github.com/Domobriks/Eterna/wiki/Elijah)
 ### Gods
 * [Goddess beyond the outer wall](https://github.com/Domobriks/Eterna/wiki/Goddess-beyond-the-outer-wall)
+* [Froggy](https://github.com/Domobriks/Eterna/wiki/Froggy)
 ### Enemies
 * [Wendigo](https://github.com/Domobriks/Eterna/wiki/Wendigo)
 
 ## Places
 * [Emperor's throne](https://github.com/Domobriks/Eterna/wiki/Emperor's-throne)
+* [Pallettown](https://github.com/Domobriks/Eterna/wiki/Pallettown)
+* [Dark forest](https://github.com/Domobriks/Eterna/wiki/Dark-forest)
+* [Laboratory Zone](https://github.com/Domobriks/Eterna/wiki/Laboratory-Zone)
 
 ## Items
 * [Water powder](https://github.com/Domobriks/Eterna/wiki/Water-powder)
