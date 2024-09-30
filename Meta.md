@@ -1,0 +1,33 @@
+# **Wiki Article Checker**
+## **Players**
+* Ealoviel `incomplete`
+* Amiel `incomplete`
+* Eden `incomplete`
+* SpongeBomb `incomplete`
+* Panini `incomplete`
+
+## **NPC’s**
+### Mortals
+* Maria `incomplete`
+* Elijah`incomplete`
+### Gods
+* Goddess beyond the outer wall `incomplete`
+* Froggy `incomplete`
+### Enemies
+* Wendigo `incomplete`
+
+## **Places**
+* Emperor's throne `incomplete`
+* Pallettown `incomplete`
+* Dark forest `incomplete`
+* Laboratory Zone `incomplete`
+
+
+
+# **Tags**
+* Player `incomplete`
+* NPC `incomplete`
+* Monster `incomplete`
+* God `incomplete`
+* Place `incomplete`
+* Magic Item `incomplete`
