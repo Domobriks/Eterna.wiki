@@ -9,7 +9,7 @@
 ## **NPC’s**
 ### Mortals
 * Maria `incomplete`
-* Elijah`incomplete`
+* Elijah `incomplete`
 ### Gods
 * Goddess beyond the outer wall `incomplete`
 * Froggy `incomplete`
