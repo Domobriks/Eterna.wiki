@@ -1,28 +1,25 @@
-# Eterna
-## Wiki
+# Wiki
 * [Home](https://github.com/Domobriks/Eterna/wiki)
 * [Meta](https://github.com/Domobriks/Eterna/wiki/Meta)
 * [Story Notes](https://github.com/Domobriks/Eterna/wiki/Story-Notes)
 
-## Characters
-### Players
+# Characters
+## Players
 * [Amiel](https://github.com/Domobriks/Eterna/wiki/Amiel)
 
-### NPC's
-**Mortals**
+## NPC's
+### Mortals
 * [Maria](https://github.com/Domobriks/Eterna/wiki/Maria)
-
-**Gods**
+### Gods
 * [Goddess beyond the outer wall](https://github.com/Domobriks/Eterna/wiki/Goddess-beyond-the-outer-wall)
-
-**Enemies**
+### Enemies
 * [Wendigo](https://github.com/Domobriks/Eterna/wiki/Wendigo)
 
-### Places
+## Places
 * [Emperor's throne](https://github.com/Domobriks/Eterna/wiki/Emperor's-throne)
 
-### Items
+## Items
 * [Water powder](https://github.com/Domobriks/Eterna/wiki/Water-powder)
 
-### Miscellaneous
+## Miscellaneous
 * [Adventure tiers](https://github.com/Domobriks/Eterna/wiki/Adventure-tiers)
