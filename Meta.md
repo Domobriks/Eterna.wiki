@@ -1,7 +1,7 @@
 # **Wiki Article Checker**
 ## **Players**
-* Ealoviel `incomplete`
 * Amiel `incomplete`
+* Ealoviel `incomplete`
 * Eden `incomplete`
 * SpongeBomb `incomplete`
 * Panini `incomplete`
