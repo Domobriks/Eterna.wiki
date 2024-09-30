@@ -19,6 +19,7 @@
 ## **Places**
 * Emperor's throne `incomplete`
 * Pallettown `incomplete`
+* Beninging `incomplete`
 * Dark forest `incomplete`
 * Laboratory Zone `incomplete`
 
