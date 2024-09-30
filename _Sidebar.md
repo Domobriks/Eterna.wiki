@@ -24,6 +24,7 @@
 ## Places
 * [Emperor's throne](https://github.com/Domobriks/Eterna/wiki/Emperor's-throne)
 * [Pallettown](https://github.com/Domobriks/Eterna/wiki/Pallettown)
+* [Beninging](https://github.com/Domobriks/Eterna/wiki/Beninging)
 * [Dark forest](https://github.com/Domobriks/Eterna/wiki/Dark-forest)
 * [Laboratory Zone](https://github.com/Domobriks/Eterna/wiki/Laboratory-Zone)
 
