@@ -1,7 +1,7 @@
 # Intro
 In the district of Beninging, [**Amiel**] _(Emilio)_ from [**Palettown**] is walking to the adventurers' guild when he hears a woman scream, _“Help me find my son. He went into the Dark Forest”_. A woman, [**Ealoviel**] _(Mario)_, from the side says, _“He's dead”_. She begins to cry, and a concerned guard checks in and assures us he's dead. Ealoviel tells her they will at least try to find her.
 
-They make it to the adventurers guild and see three people, [**Eden**] _(Balkis)_, [**SpongeBomb**] _(Joe)_, and [**Panini**] _(Darrell)_, looking for a drink. They introduce themselves and agree to join the guild and the mission. We check the [**Finding the Son**] quest, which is a [**diamond tier adventure**]. Since we just joined, we are not allowed to take it.
+They make it to the adventurers guild and see three people, [**Eden**] _(Balkis)_, [**SpongeBomb**] _(Joe)_, and [**Panini**] _(Darrell)_, looking for a drink. They introduce themselves and agree to join the guild and the mission. We check the [Finding the Son](https://github.com/Domobriks/Eterna/wiki/Story-Notes#finding-the-son) quest, which is a [**diamond tier adventure**]. Since we just joined, we are not allowed to take it.
 
 In order to do the quest, we need to find a diamond level adventurer, [**Maria**]. Luckily, she walks into the door. Dressed Bloodborne style with two weapons at her side. We try to approach her, but she ignores us. After some persuasion, she agrees to help, but can't guarantee our safety.
 
