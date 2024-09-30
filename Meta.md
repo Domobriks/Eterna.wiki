@@ -22,6 +22,9 @@
 * Dark forest `incomplete`
 * Laboratory Zone `incomplete`
 
+## Items
+* Water powder `incomplete`
+
 ## Miscellaneous
 * Adventure tiers `incomplete`
 
