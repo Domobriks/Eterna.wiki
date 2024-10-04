@@ -14,3 +14,8 @@ Ealoviel's time in the lower city transformed her into a more resourceful and pr
 
 # Alignment and Motivations
 Ealoviel (Neutral Good), though blunt in her interactions, is deeply motivated by a desire to help others. Her experiences have made her acutely aware of how quickly life can unravel, and she is determined to prevent others from suffering the same fate she endured. She believes that doing the right thing can make a difference in the world. However, she remains pragmatic, understanding that sometimes the right choice requires subtlety, deception, or bending the rules to achieve a greater good. Ealoviel strives to use her powers for the benefit of those less fortunate, particularly those who, like her, have been unjustly cast aside by society.
+
+
+
+# Meta
+Ealoviel is played by Mario
