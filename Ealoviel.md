@@ -18,4 +18,4 @@ Ealoviel (Neutral Good), though blunt in her interactions, is deeply motivated b
 
 
 # Meta
-Ealoviel is played by Mario
+Ealoviel is played by Mario.
