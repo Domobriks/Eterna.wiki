@@ -17,3 +17,6 @@ SpongeBomb, though bound by this curse, harbors a deep desire for vengeance and 
 The Goddess Beyond the Abyssal Ocean is SpongeBomb's ultimate nemesis. She is a dark and powerful deity, shrouded in mystery, who resides in the depths of the Abyssal Ocean, a place that remains inaccessible and filled with unknown horrors. Her power extends far beyond the mortal realm, and her thirst for control and domination has left entire civilizations in ruin.
 
 Though worshiped out of fear, her influence spreads across the seas and into the hearts of those who dare defy her. SpongeBomb's quest to resist her control and seek retribution against her has made him a symbol of resilience and defiance, despite the overwhelming odds.
+
+# #Meta#
+SpongeBomb is played by Joe
