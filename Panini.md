@@ -4,6 +4,8 @@
 * **Class:** 
 * **Alignment:** 
 
+***
+
 # Abandoned and Alone
 Panini was left as a baby at an orphanage on the outskirts of a market town. As a half-elf, he always felt like an outsider. Other children either teased him for his elven heritage or for not being fully human. Growing up, he felt isolated and distant from the rest of the world. But the melodies played by street performers caught his heart. Their music, free and full of life, stirred something deep within him.
 
@@ -27,7 +29,7 @@ Despite his best efforts, Elara’s condition continued to decline. On a cold wi
 
 * **2.	Uncover His Own Origins:** While uncovering his parentage and elven heritage is important to Panini, it isn’t his primary focus. Clues about his family’s history could still emerge, leading him to ancient elven enclaves, noble bloodlines, or dark secrets about why he was abandoned. However, this search remains secondary to his deeper mission of solving the mystery behind Elara's illness.
 
-
+***
 
 # #Meta#
 Panini is played by Darrel.
