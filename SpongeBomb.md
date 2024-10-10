@@ -4,6 +4,8 @@
 * **Class:** 
 * **Alignment:** 
 
+***
+
 SpongeBomb hails from a mysterious and long-forgotten civilization of ancient elves, known for their deep connection to nature, magic, and the mysteries of the world. This civilization thrived for millennia, existing in harmony with the elements and living in peace across vast, enchanted forests and ancient cities. However, the civilization's legacy came to a tragic and abrupt end during a catastrophic event known as the Great Cleansing.
 
 # The Great Cleansing
@@ -23,7 +25,7 @@ The Goddess Beyond the Abyssal Ocean is SpongeBomb's ultimate nemesis. She is a 
 
 Though worshiped out of fear, her influence spreads across the seas and into the hearts of those who dare defy her. SpongeBomb's quest to resist her control and seek retribution against her has made him a symbol of resilience and defiance, despite the overwhelming odds.
 
-
+***
 
 # #Meta#
 SpongeBomb is played by Joe
