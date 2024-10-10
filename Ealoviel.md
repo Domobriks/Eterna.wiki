@@ -4,6 +4,8 @@
 * **Class:** Sorcerer
 * **Alignment:** Neutral Good
 
+***
+
 Ealoviel, a wild magic sorcerer, comes from the upper echelons of Eternan society. Born into aristocracy, she was endowed with magical powers from a young age, though her abilities stemmed from wild magic, a chaotic and unpredictable form of magical energy. Despite her noble birth, Ealoviel’s use of this untamed magic for recreation placed her at odds with the expectations of high society, which viewed such powers with suspicion. Her unpredictable abilities often caused concern among the elite, who preferred more disciplined and controlled forms of magic.
 
 # Early Life
@@ -21,7 +23,7 @@ Ealoviel's time in the lower city transformed her into a more resourceful and pr
 # Alignment and Motivations
 Ealoviel (Neutral Good), though blunt in her interactions, is deeply motivated by a desire to help others. Her experiences have made her acutely aware of how quickly life can unravel, and she is determined to prevent others from suffering the same fate she endured. She believes that doing the right thing can make a difference in the world. However, she remains pragmatic, understanding that sometimes the right choice requires subtlety, deception, or bending the rules to achieve a greater good. Ealoviel strives to use her powers for the benefit of those less fortunate, particularly those who, like her, have been unjustly cast aside by society.
 
-
+***
 
 # #Meta#
 Ealoviel is played by Mario.
