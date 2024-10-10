@@ -1,4 +1,4 @@
-* **Race:** Eladrin
+* **Race:** Eladrin (Elf)
 * **Age:** 95
 * **Gender:** Female
 * **Class:** Artificer
@@ -16,3 +16,6 @@ Growing up in the slums, Eden quickly learned that survival required resourceful
 Eden’s past remains largely a mystery, with no clear recollection of her origins or family. The only clue she has to her identity is a birthmark located on her hip, a mark she once spotted on another person during a violent confrontation in the slums. A group of cloaked men appeared suddenly one day, their aura exuding an overwhelming sense of power and menace. These men wreaked havoc on the slums, destroying everything in their path and killing anyone who dared to oppose them. Their skill in combat was extraordinary, matching the abilities of a mysterious family of Elven nobles that tend to avoid public eyes but who are renowned for their martial prowess and deadly efficiency.
 
 During the chaos of the fight, Eden caught sight of one of the cloaked men, whose hip bore the same birthmark as hers. The cloaked men also shared a striking physical similarity with Eden—dark hair and bright amber eyes, an unusual and rare combination in Eterna. This was an oddity, as such features are not commonly seen among the Eladrin. The resemblance was so uncanny that it almost felt as if Eden belonged with them, as if they were connected by something deeper than mere coincidence. This discovery left her confused and intrigued, sparking a deep desire to uncover the truth about her birthmark, the cloaked men, and the connection to her own past that she has long forgotten. The event raised more questions than answers, and Eden has since become obsessed with finding out more about the mysterious figures and what they might reveal about her true heritage.
+
+# #Meta#
+Eden is played by Balkis.
