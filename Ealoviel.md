@@ -1,3 +1,9 @@
+* **Race:** Half-Elf
+* **Age:** 105
+* **Gender:** Female
+* **Class:** Sorcerer
+* **Alignment:** Neutral Good
+
 Ealoviel, a wild magic sorcerer, comes from the upper echelons of Eternan society. Born into aristocracy, she was endowed with magical powers from a young age, though her abilities stemmed from wild magic, a chaotic and unpredictable form of magical energy. Despite her noble birth, Ealoviel’s use of this untamed magic for recreation placed her at odds with the expectations of high society, which viewed such powers with suspicion. Her unpredictable abilities often caused concern among the elite, who preferred more disciplined and controlled forms of magic.
 
 # Early Life
