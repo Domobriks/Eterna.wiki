@@ -1,10 +1,10 @@
 # **Wiki Article Checker**
 ## **Players**
 * Amiel `incomplete`
-* Ealoviel `incomplete`
+* Ealoviel
 * Eden `incomplete`
-* SpongeBomb `incomplete`
-* Panini `incomplete`
+* SpongeBomb 
+* Panini 
 
 ## **NPC’s**
 ### Mortals
