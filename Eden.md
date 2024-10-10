@@ -17,5 +17,7 @@ Eden’s past remains largely a mystery, with no clear recollection of her origi
 
 During the chaos of the fight, Eden caught sight of one of the cloaked men, whose hip bore the same birthmark as hers. The cloaked men also shared a striking physical similarity with Eden—dark hair and bright amber eyes, an unusual and rare combination in Eterna. This was an oddity, as such features are not commonly seen among the Eladrin. The resemblance was so uncanny that it almost felt as if Eden belonged with them, as if they were connected by something deeper than mere coincidence. This discovery left her confused and intrigued, sparking a deep desire to uncover the truth about her birthmark, the cloaked men, and the connection to her own past that she has long forgotten. The event raised more questions than answers, and Eden has since become obsessed with finding out more about the mysterious figures and what they might reveal about her true heritage.
 
+
+
 # #Meta#
 Eden is played by Balkis.
