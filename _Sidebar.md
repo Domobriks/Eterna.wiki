@@ -18,6 +18,7 @@
 ### Gods
 * [Goddess beyond the outer wall](https://github.com/Domobriks/Eterna/wiki/Goddess-beyond-the-outer-wall)
 * [Froggy](https://github.com/Domobriks/Eterna/wiki/Froggy)
+* [The Goddess Beyond the Abyssal Ocean](https://github.com/Domobriks/Eterna/wiki/The-Goddess-Beyond-the-Abyssal-Ocean)
 ### Enemies
 * [Wendigo](https://github.com/Domobriks/Eterna/wiki/Wendigo)
 
