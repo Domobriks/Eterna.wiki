@@ -1,7 +1,6 @@
-# The Great Cleansing
-
 SpongeBomb hails from a mysterious and long-forgotten civilization of ancient elves, known for their deep connection to nature, magic, and the mysteries of the world. This civilization thrived for millennia, existing in harmony with the elements and living in peace across vast, enchanted forests and ancient cities. However, the civilization's legacy came to a tragic and abrupt end during a catastrophic event known as the Great Cleansing.
 
+# The Great Cleansing
 The Great Cleansing marked the end of SpongeBomb's people and their culture. During this cataclysm, the malevolent deity known as "The Goddess Beyond the Abyssal Ocean" emerged, wielding immense power. The origins of this deity remain largely unknown, but her wrath was swift and devastating. In her pursuit of dominance, she sought to obliterate the ancient elves and wipe out their existence.
 
 The Great Cleansing was not just an event of mass destruction, but one of complete subjugation. The Goddess unleashed waves of dark magic and calamities that ravaged the lands, leaving no survivors except for SpongeBomb. Friends, family, and every living member of his civilization were erased, leaving nothing but ruins and memories.
