@@ -24,4 +24,4 @@ This 'god' will be our undoing!!! Does no one see it? Living in a world where th
 
 Father please, Forgive us. For we do not know what we have done.
 
--Po Pando (Dead)
+-Unnamed Author (Dead)
