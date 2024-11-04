@@ -15,4 +15,4 @@ She is a very good person as her religion requires her to be a pacifist. She wil
 # Goal
 Her ultimate goal is to try to make a differnce in people's their heart. She wants to help everyone that asks and even those who are unwilling to seek for help. 
 
-After finding out what happened to her own brother she swore to findout why this happened to him and why everyone forgot him.
+After finding out what happened to her own brother she swore to findout why this happened to him and why everyone except her forgot him.
