@@ -9,7 +9,9 @@ The first hunter also named Maria is one of the 5 highest ranking adventurers in
 # Background?
 Among the 5 diamond rank adventures she is the most mysterious. Seemingly leaving no trace of a previous life behind. Like she was spawned in for plot convenience.
 
+Rumors have been spreading about the lone hunter. Rumors of her ties to nobility and rumors of her decision of staying in the lowest part of society. These rumors cannot be verified as the sources have been dissapearing.
+
 # Rising the ranks
-One thing Maria is the best at is hunting this talent made her rise thru the ranks with exceptional speed. Even among the other diamond rank adventures who are exceptional at hunting. She is the best. May it be an animal, monster or human all her prey will eventually fall into her hands. She handles every job with diligence making her gain alot of reqocnision from the higher ups in the adventurers guild. After a year she achieved the rank of diamond being the fifth person to do so.
+One thing Maria is the best at is hunting this talent made her rise thru the ranks with exceptional speed. Even among the other diamond rank adventures who are exceptional at hunting. She is the best. May it be an animal, monster or human all her prey will eventually fall into her hands. She handles every job with diligence making her gain alot of reqocnision from the higher ups in the adventurers guild. After a year she achieved the rank of diamond being the fifth person to ever do so.
 
 
