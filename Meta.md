@@ -8,8 +8,8 @@
 
 ## **NPC’s**
 ### Mortals
-* Maria `incomplete`
-* Elijah `incomplete`
+* Maria `Under Construction`
+* Elijah `Under Construction`
 ### Gods
 * Goddess beyond the outer wall `incomplete`
 * Froggy `incomplete`
