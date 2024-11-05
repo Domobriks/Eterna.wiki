@@ -18,7 +18,7 @@ Isaac is respected by everyone in his team. They find him fascinating and find i
 The higher ups love him to no end. Everything they ask of the scientist will be done with accurcy they had never seen before. It has gone to the point where whatever research he wants to partake in. It wil be funded.
 
 # Goals
-If you where to talk to the scientist. You would think he could shape the world and make his goal instantly happen with the snap of his fingers. He will not let anyone stop him from finishing whatever he started.
+If you where to talk to the scientist. You would think he could shape the world and make his goal instantly happen with the snap of his fingers. In this cruel reality that is simply not possible. That is why he will not let anyone stop him from finishing whatever he started.
 
 Rumors have been going around that whatever he is planning. Has to do with the girl that follows him around.
 
