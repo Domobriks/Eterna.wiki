@@ -1,4 +1,4 @@
-* **Race:** ???
+* **Race:** Human
 * **Age:** 21
 * **Gender:** Female
 * **Class:** Cleric
