@@ -17,6 +17,7 @@
 * [Elijah](https://github.com/Domobriks/Eterna/wiki/Elijah)
 * [Alice](https://github.com/Domobriks/Eterna/wiki/Alice)
 * [Isaac](https://github.com/Domobriks/Eterna/wiki/Isaac)
+* [Cynthia](https://github.com/Domobriks/Eterna/wiki/Cynthia)
 ### Gods
 * [Goddess beyond the outer wall](https://github.com/Domobriks/Eterna/wiki/Goddess-beyond-the-outer-wall)
 * [Froggy](https://github.com/Domobriks/Eterna/wiki/Froggy)
