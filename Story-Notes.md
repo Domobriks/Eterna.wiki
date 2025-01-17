@@ -14,7 +14,7 @@ We exit the forest and we see the woman. We tell her the news, but she doesn't k
 
 But the girl, [**Elijah**](https://github.com/Domobriks/Eterna/wiki/Elijah), remembers her brother. She is a worshiper of [**Froggy**](https://github.com/Domobriks/Eterna/wiki/Froggy) of a high level, enough to give sermons. We ask her why no one else remembers and why she still does. We go to the Froggy temple where she prays, and we learn from Froggy that she made her remember her brother despite the _“future consequences”_. She needs it to complete her destiny and to ensure the future.
 
-#
+# The middle class
 A week has passed since, having done various adventures in the meantime. We are trying to gain a reputation. During those quests we see various people with lab coats and armed guards. There is also one with four arms. They are accompanied by a young girl. They go in and out of the forest. You usually wouldt see these people in the slums, they look very official. 
 
 We start off in the adventurers tavern. Ealoviel and Eden are not drunk, Spogebomb and Amiel are tipsy, while Panini and Elijah are drunk. Maria on the other hand is blacked out. We feel the ground tremble and we hear a massive explosion from the forest. Eden and Ealoviel go to check it out while the rest try to sober up and wake up Maria. We assume there are more Wendigo. We go through the same entrance and reach the same fork in the road. We go back to the right, and after endless walking we reach a fire, trees levelled, and the wall that separates the outside world and the city, is looming above us. We see a bunch of bodies, most of whom are armed guards.
@@ -38,7 +38,7 @@ At the same time, we run to the house of the lost bomb maker. It's empty and dus
 Spongebomb was interrogated but was let go after they realised he had nothing to do with it besides being a dumbass. He makes it back to the group after seeing the commotion. We plan to use a bit of the powder as a distraction to infiltrate the lab.
 
 
-#The Laboratory raid
+# The Laboratory raid
 We received a map from Oil via WhatsApp. Eden synthesises powder for a total of 180 units of a barrell. She uses 30 units to make bombs she will scatter around the facility. The plan is to disguise ourselves like scientists (Panini, Eden, SpongeBomb) and (Ealoviel and Maria), guarding Amiel who acts like a prisoner. He knows where the generators are and knows how to destabilize them without a bomb.
 
 We go to a store to get some coats and armor for the guards. After haggling we pay 25 gold. We tell the guards Amiel needs to be contained fast to get past ID check, he guides us and we go to room 5. It is dim and has a large, deep square hole in the middle. Above it there hang large wires that go all the way down that are locked in place. There is a console there and a big button that says up. Ealoviel casts feather fall and we throw the homunculus into the hole. It takes 10 seconds and means the hole is 500 feet deep. He video calls on WhatsApp and we see dead scientists, guards shooting at something, and then we see a sword flying to Oil and the feed cuts.
