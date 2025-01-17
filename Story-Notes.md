@@ -36,3 +36,26 @@ Backstage, FireFly turns on the light to reveal herself and charges at SpongeBom
 At the same time, we run to the house of the lost bomb maker. It's empty and dusty. We search the house, most of it is empty, but Eden finds an underground stash of powder, blueprints, and finished bombs. We hear a fuse and we start to run. A bomb goes off and unfortunately Amiel gets hurt heavily. We also see two guards running away.
  
 Spongebomb was interrogated but was let go after they realised he had nothing to do with it besides being a dumbass. He makes it back to the group after seeing the commotion. We plan to use a bit of the powder as a distraction to infiltrate the lab.
+
+
+#The Laboratory raid
+We received a map from Oil via WhatsApp. Eden synthesises powder for a total of 180 units of a barrell. She uses 30 units to make bombs she will scatter around the facility. The plan is to disguise ourselves like scientists (Panini, Eden, SpongeBomb) and (Ealoviel and Maria), guarding Amiel who acts like a prisoner. He knows where the generators are and knows how to destabilize them without a bomb.
+
+We go to a store to get some coats and armor for the guards. After haggling we pay 25 gold. We tell the guards Amiel needs to be contained fast to get past ID check, he guides us and we go to room 5. It is dim and has a large, deep square hole in the middle. Above it there hang large wires that go all the way down that are locked in place. There is a console there and a big button that says up. Ealoviel casts feather fall and we throw the homunculus into the hole. It takes 10 seconds and means the hole is 500 feet deep. He video calls on WhatsApp and we see dead scientists, guards shooting at something, and then we see a sword flying to Oil and the feed cuts.
+
+We continue to room 4. This is where Amiel worked and he sees it gets more decrepit and decrepit, until half the room is gone. We see a ball of energy in the middle of the room arcing everywhere. There is no more plan. There is no generator.
+
+Ealoviel and Eden go to the telescope room to see what's going on. There is a giant warning sign on the screen and everyone is stressed. The scientists explained the white wolf woman hybrid is loose. We see the feed of a white wolf with two swords killing everyone. She has a disease that has a lot of rocks growing on her body. Her medical records show she is dying. They don't know how she got there, she just showed up. I look around and see the map. The remaining room is a factory. Ealoviel says she has to go to the bathroom and run back to the generator room and tell them to light the fuse when she says so.
+ 
+Balkis goes into the observatory and uses the telescope and she looks at the stars. As she looks at them, she also feels looked at.
+
+She tells Eden to grab a computer and run when Ealoviel says. Ealoviel then knocks out a scientist and runs to the exit and screams "Light the fuse!". Everyone does their thing and as soon as we leave the base explodes.
+
+The wolf comes out hurt but alive. A guy with big wings also flies towards us with high speed. I try to ask them for mercy because we saved them. The winged man lands in front of us with a long broadsword looking mad. He grabs the sword and an energy flies to us. We try to dodge and only Balkis avoids it. We convince him Elijah can heal her but we are interrupted by Issac and Alice who show up. The winged man asks if we work for them and he gets mad. He slashes Ealoviel and she gets transported into the ininite void. A being approaches me and says “It isn’t your time yet. Come back to me when you are strong” and Ealoviel gets sent back with little health.
+
+The winged man gets mad at “her interference”. I tell him we are not with Isaac and he dashes towards him and knocks him out. He blitzes towards Alice and says “This time, you will work for me”. He knocks her out and flies towards the main tower. As he arrives we see him crash into it.
+
+We have a half-dead Isaac, a half-dead wolf, and we see a message in front of us that says “The god of humanity has been slain. This world is now in great turmoil. The gods are awaiting your response”.
+
+We tie up Isaac and we take him and the Wolf to Elijiah to heal her.
+
